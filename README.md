@@ -1,5 +1,5 @@
 
-# Hi, I'm Semen 👋
+# Hi, I'm Sam 👋
 
 ### Developer · Automation & Integrations
 
