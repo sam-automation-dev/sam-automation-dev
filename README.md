@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**sam-automation-dev/sam-automation-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Semen 👋
 
-Here are some ideas to get you started:
+### Developer · Automation & Integrations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build practical digital solutions for real-world business needs.
+
+**Areas I work with**
+- 🐍 Python & Backend Development
+- 🤖 Telegram & MAX Bots
+- ⚙️ Business Process Automation
+- 🔗 API & Web Integrations
+- ☎️ Cloud Telephony & Virtual PBX Systems
+- 💻 Web Development
+
+*Always learning. Always building.*
